@@ -4,8 +4,9 @@ The named places and the cities of **Grenada** (GD), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 2,192 places in 1 part(s) of this repository
+- 2,193 places in 1 part(s) of this repository
 - 145 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 44 transport stops and 2 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 

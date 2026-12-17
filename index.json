@@ -4,21 +4,21 @@
   "iso": "GD",
   "name": "Grenada"
  },
- "at": "2026-12-09T21:11:33Z",
+ "at": "2026-12-17T01:20:34Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 2192,
+ "count": 2193,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 2192,
-   "bytes": 154285,
+   "count": 2193,
+   "bytes": 154363,
    "south": 11.9872,
    "north": 12.5965
   }
  ],
- "bytes": 154285,
+ "bytes": 154363,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,12 +29,21 @@
    {
     "file": "cities/part-0001.json",
     "count": 145,
-    "bytes": 9923,
+    "bytes": 9928,
     "south": 11.9961,
     "north": 12.516
    }
   ],
-  "bytes": 9923
+  "bytes": 9928
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-17T01:20:34Z",
+  "count": 44,
+  "routes": 2,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-gd",
  "repositoryOf": 1,

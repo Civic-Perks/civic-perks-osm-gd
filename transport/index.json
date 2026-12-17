@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "GD",
+  "name": "Grenada"
+ },
+ "at": "2026-12-17T01:20:34Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 44,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 44,
+   "bytes": 3938,
+   "south": 12.0015,
+   "north": 12.5965
+  }
+ ],
+ "bytes": 3938,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 2,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 2,
+    "bytes": 500
+   }
+  ],
+  "bytes": 500,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
